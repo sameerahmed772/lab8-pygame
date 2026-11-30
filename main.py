@@ -3,6 +3,8 @@ import random
 import math
 from typing import List, Tuple, Optional, TypedDict
 
+__version__ = "0.1.0"
+
 # ============================================================================
 # CONSTANTS
 # ============================================================================
@@ -297,7 +299,7 @@ def draw_ui(
 def main():
     pygame.init()
     screen = pygame.display.set_mode((WIDTH, HEIGHT))
-    pygame.display.set_caption("Lab 8: Pygame Simulation")
+    pygame.display.set_caption(f"Lab 8: Pygame Simulation v{__version__}")
     clock = pygame.time.Clock()
     font = pygame.font.SysFont(None, 24)
 
