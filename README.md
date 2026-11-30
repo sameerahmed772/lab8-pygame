@@ -39,6 +39,17 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Versioning and dependency updates
+
+The application version is shown in the window title and is maintained in
+`main.py`. Python Semantic Release updates it and creates a GitHub release when
+a qualifying Conventional Commit reaches `main` (`feat:` for a minor release,
+`fix:` for a patch release, and `BREAKING CHANGE:` for a major release).
+
+Renovate checks Python requirements and GitHub Actions dependencies on Mondays.
+The Renovate workflow also supports manual runs and requires a repository
+Actions secret named `RENOVATE_TOKEN`.
+
 ## Technical Concepts
 
 The simulation uses frame-based updates and `pygame.time.get_ticks()` for per-entity lifecycle tracking. Smaller entities flee from larger nearby entities, while larger entities chase smaller ones. Steering strength is weighted by distance to create more responsive interactions.
