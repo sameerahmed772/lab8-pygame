@@ -2,6 +2,18 @@
 
 <!-- version list -->
 
+## v1.0.0 (2026-11-30)
+
+### Features
+
+- Demo major release
+  ([`8c36a1a`](https://github.com/sameerahmed772/lab8-pygame/commit/8c36a1aa3a3eba89b857af9e4476f0ef11ee46cc))
+
+### Breaking Changes
+
+- Demonstrate a major version bump.
+
+
 ## v0.2.0 (2026-11-30)
 
 ### Features

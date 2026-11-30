@@ -3,7 +3,7 @@ import random
 import math
 from typing import List, Tuple, Optional, TypedDict
 
-__version__ = "0.2.0"
+__version__ = "1.0.0"
 
 # ============================================================================
 # CONSTANTS
