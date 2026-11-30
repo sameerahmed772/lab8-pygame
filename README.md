@@ -47,8 +47,8 @@ a qualifying Conventional Commit reaches `main` (`feat:` for a minor release,
 `fix:` for a patch release, and `BREAKING CHANGE:` for a major release).
 
 Renovate checks Python requirements and GitHub Actions dependencies on Mondays.
-The Renovate workflow also supports manual runs and requires a repository
-Actions secret named `RENOVATE_TOKEN`.
+The workflow can also be run manually; manual runs ignore the schedule. It uses
+the workflow's `GITHUB_TOKEN` with permission to open dependency PRs.
 
 ## Technical Concepts
 

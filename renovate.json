@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
+  "extends": ["config:recommended", ":pinVersions"],
   "dependencyDashboard": true,
   "schedule": ["before 6am on Monday"],
   "packageRules": [
